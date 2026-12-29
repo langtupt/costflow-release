@@ -14,3 +14,10 @@ curl -fsSL https://github.com/langtupt/costflow-release/releases/latest/download
 ```
 
 Gói có chữ ký; bộ cài kiểm chữ ký trước khi cài. / *Packages are signed and verified before installing.*
+
+## App Android
+
+Tải trên điện thoại / *download on your phone*: [CostFlow-1.2.0.apk](https://github.com/langtupt/costflow-release/releases/download/v1.2.0/CostFlow-1.2.0.apk)
+
+Android 7.0 trở lên. Mở file vừa tải, cho phép cài từ nguồn này, rồi đăng nhập bằng địa chỉ máy chủ, tên và mật khẩu như trên trang web.
+*Android 7.0 or later. Open the file, allow installing from this source, then sign in with the server address, user name and password you use on the web.*
